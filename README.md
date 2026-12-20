@@ -216,6 +216,7 @@ Play, train, or experiment with Block Puzzle games directly in your browser.
 
 - **[Blokie](https://github.com/gary-z/blokie)** `JavaScript` - Sophisticated heuristics achieving professional-level scores.
 
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[WoodokuAI](https://github.com/CosmicSubspace/WoodokuAI)** `C++` - Multi-threaded search with configurable depth.
 
 - **[zx80/1010](https://github.com/zx80/1010)** `Python` - Optimized heuristic solver for 1010!
